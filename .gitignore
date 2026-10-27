@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+processed_email_ids.json
+.venv/
+venv/
