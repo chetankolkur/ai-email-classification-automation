@@ -4,3 +4,5 @@ __pycache__/
 processed_email_ids.json
 .venv/
 venv/
+.vscode/
+classification_results.csv
